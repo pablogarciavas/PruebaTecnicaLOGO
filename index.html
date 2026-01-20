@@ -15,56 +15,59 @@
     </style>
 </head>
 <body class="bg-white">
-    <div class="min-h-screen flex items-center justify-center p-8">
-        <div class="max-w-4xl w-full relative">
-            <!-- Main content area -->
-            <div class="p-12">
-                <h1 class="text-4xl font-bold text-center mb-16">Plain white shop</h1>
-                
-                <!-- Products section -->
-                <div class="flex justify-center gap-12 bg-gray-200 p-8">
+    <!-- First viewport section -->
+    <section class="h-screen flex flex-col justify-center items-center px-8">
+        <div class="w-full max-w-5xl">
+            <!-- Title -->
+            <h1 class="text-5xl font-bold text-center mb-32">Plain white shop</h1>
+            
+            <!-- Products section -->
+            <div class="bg-gray-300 py-12 px-8">
+                <div class="flex justify-center gap-16">
                     <!-- Product 1 -->
                     <div class="text-center">
-                        <h2 class="font-bold text-lg mb-2">Product<br>Circulizer</h2>
-                        <button class="border-2 border-black px-4 py-2 bg-white hover:bg-gray-100">Add to cart</button>
+                        <h2 class="font-bold text-xl mb-4 leading-tight">Product<br>Circulizer</h2>
+                        <button class="border-2 border-black px-6 py-2 bg-white hover:bg-gray-100 font-medium">Add to cart</button>
                     </div>
                     
                     <!-- Product 2 -->
                     <div class="text-center">
-                        <h2 class="font-bold text-lg mb-2">Darkshield<br>AI</h2>
-                        <button class="border-2 border-black px-4 py-2 bg-white hover:bg-gray-100">Add to cart</button>
+                        <h2 class="font-bold text-xl mb-4 leading-tight">Darkshield<br>AI</h2>
+                        <button class="border-2 border-black px-6 py-2 bg-white hover:bg-gray-100 font-medium">Add to cart</button>
                     </div>
                     
                     <!-- Product 3 -->
                     <div class="text-center">
-                        <h2 class="font-bold text-lg mb-2">Risk<br>Network</h2>
-                        <button class="border-2 border-black px-4 py-2 bg-white hover:bg-gray-100">Add to cart</button>
+                        <h2 class="font-bold text-xl mb-4 leading-tight">Risk<br>Network</h2>
+                        <button class="border-2 border-black px-6 py-2 bg-white hover:bg-gray-100 font-medium">Add to cart</button>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Footer section -->
-            <div class="p-12 text-center relative">
-                <div class="mb-8">
-                    <p class="text-2xl font-bold mb-4">used here,</p>
-                    <div class="flex justify-center gap-8 mb-2">
-                        <span class="text-sm">business1</span>
-                        <span class="text-sm">business2</span>
-                        <span class="text-sm">business3</span>
-                        <p class="text-2xl font-bold">used there</p>
-                        <span class="text-sm">business4</span>
-                        <span class="text-sm">business5</span>
-                        <span class="text-sm">business6</span>
-                    </div>
-                    <p class="text-2xl font-bold">used everywhere</p>
-                </div>
-                
-                <div class="mt-12">
-                    <p class="text-xl font-bold mb-2">copyright 2025</p>
-                    <p class="text-lg italic font-bold">STARK INDUSTRIES</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
+    
+    <!-- Footer section (visible on scroll) -->
+    <section class="min-h-screen flex flex-col justify-center items-center px-8 py-16">
+        <div class="w-full max-w-5xl text-center">
+            <div class="mb-16">
+                <p class="text-3xl font-bold mb-6">used here,</p>
+                <div class="flex justify-center items-center gap-12 mb-4">
+                    <span class="text-base">business1</span>
+                    <span class="text-base">business2</span>
+                    <span class="text-base">business3</span>
+                    <p class="text-3xl font-bold mx-4">used there</p>
+                    <span class="text-base">business4</span>
+                    <span class="text-base">business5</span>
+                    <span class="text-base">business6</span>
+                </div>
+                <p class="text-3xl font-bold">used everywhere</p>
+            </div>
+            
+            <div class="mt-20">
+                <p class="text-2xl font-bold mb-3">copyright 2025</p>
+                <p class="text-xl italic font-bold">STARK INDUSTRIES</p>
+            </div>
+        </div>
+    </section>
 </body>
 </html>
